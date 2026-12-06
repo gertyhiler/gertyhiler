@@ -4,6 +4,16 @@ I’m a software engineer with a strong frontend background. My work increasingl
 
 I build tools for my own work and share the useful parts: everyday utilities, reusable workflows for coding agents, and concrete examples of how I organize software.
 
+## Selected projects
+
+- **[Project Harness](https://github.com/gertyhiler/project-harness)** — a practical guide to setting up coding agents in an existing repository, with project instructions, a shared Makefile command contract, and quality gates.
+- **[SkillsX](https://github.com/gertyhiler/skillsx)** — a Node.js CLI for installing and verifying agent skills from a versioned project registry.
+- **[Link Router](https://github.com/gertyhiler/link-router)** — a macOS menu bar app that opens links in the right Chrome profile using editable rules.
+
+## Open-source contributions
+
+- **[Portato](https://github.com/portuber/portato)** — I contribute to this SSH port-forwarding manager and maintain a fork with a native macOS menu bar client for its Go daemon. I proposed an SSH agent and identity fallback fix and discussed the daemon metadata needed by the native client upstream. [My fork](https://github.com/gertyhiler/portato) · [SSH fix](https://github.com/portuber/portato/pull/2) · [Upstream discussion](https://github.com/portuber/portato/issues/3)
+
 ## Tools I use daily
 
 - **[Projects](https://github.com/gertyhiler/projects)** — one terminal picker for Git repositories and worktrees across local and SSH machines.
